@@ -2,7 +2,7 @@
 
 ai infra / dev tools
 
-Member of Technical Staff at **Cohere**. 
+member of technical staff at **cohere**. 
 
 prev. Coinbase, SpaceX and Wealthsimple
 
