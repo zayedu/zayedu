@@ -1,14 +1,9 @@
 # zayed
 
-ai infrastructure. financial data. occasional weird ideas.
+ai infra / dev tools
 
-Intern of Technical Staff at **Cohere**. Software engineering at **McMaster**.
+Member of Technical Staff at **Cohere**. 
 
-<sub>previously Coinbase, SpaceX, Wealthsimple, and RBC</sub>
+previously Coinbase, SpaceX and Wealthsimple
 
-<br>
-
-### selected work
-
-- [Invariant](https://github.com/zayedu/invariant) — researching verifiers for bugs that visible tests miss
-- [ChainedSimple](https://github.com/zayedu/ChainedSimple) — AI-assisted financial document verification; DeltaHacks XI winner
+[pigeon](github.com/zayedu/pigeon) and [tandem](github.com/tandemkv/tandem)
